@@ -1,0 +1,91 @@
+@font-face {
+    font-family: 'fonti1';
+    src: url('../fonts/fonti1.ttf');
+}
+
+
+body{
+    background-color:rgb(255, 255, 255);
+}
+
+.cal-main-div{
+    text-align: center;
+    margin-top: 80px;
+}
+
+.inp-cal-div{
+    display: inline-block;
+    width: 292px;
+    height: 207px;
+    background-color:hsl(205deg 100% 10%);
+    border-radius: 20px 20px 0px 0px;
+}
+
+.div-val{
+    background-color: hsl(205deg 100% 10%);
+    width: 100%;
+    height: 50%;
+    color: white;
+    font-size: 150%;
+    margin-top: 80px;
+    direction: rtl;
+    padding: 18px;
+    font-family:'fonti1';
+    border: none;
+    outline: none;
+    padding-bottom: 50px;
+    text-align: right;
+    direction:ltr;
+}
+
+.all-btns{
+    display: inline-block;
+}
+
+.b-r-btn{
+    border-radius: 0px 0px 20px 0px;
+    margin-top: -68px;
+    padding-bottom: 134px;
+}
+
+.b-r-btn p{
+    margin-top: 30px;
+}
+
+.b-l-btn{
+    border-radius: 0px 0px 0px 20px;
+}
+
+.match-e{
+    padding-top: 30px;
+}
+
+.btn-0{
+    width: 146px !important;
+}
+
+.bluebary{
+    color:hsl(248deg 56% 66%) !important;
+}
+
+.btns{
+    width: 73px;
+    height: 50px;
+    border: 1px solid red;
+    height: 68px;
+    font-size: 226%;
+    color: hsl(127deg 68% 39%);
+    border: 1px solid hsl(215deg 82% 9%);
+    background-color: hsl(206deg 100% 15%);
+    transition: 0.5s;
+}
+
+.btns:hover{
+    background-color: rgb(5, 76, 131);
+}
+
+.icon{
+    width: 100%;
+    height: 50%;
+}
+
